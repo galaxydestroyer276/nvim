@@ -23,6 +23,8 @@ return {
             -- Python
             "jedi_language_server",
             "ruff",
+            -- Fish Shell
+            "fish_lsp",
         },
     },
 }
