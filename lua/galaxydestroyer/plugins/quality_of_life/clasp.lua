@@ -2,16 +2,16 @@ return {
     url = "https://github.com/xzbdmw/clasp.nvim",
     keys = {
         {
-            "<c-d>",
+            "<c-l>",
             function()
-                require("clasp").wrap("prev")
+                require("clasp").wrap("next")
             end,
             mode = { "n", "i" },
         },
         {
-            "<c-l>",
+            "<c-;>",
             function()
-                require("clasp").wrap("next")
+                require("clasp").wrap("prev")
             end,
             mode = { "n", "i" },
         },
